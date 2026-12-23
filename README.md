@@ -20,6 +20,5 @@ A demo of booking a concert ticket the way a customer would do it in a chat: pic
 - Not delivered work for the venue, and not affiliated with it. The venue's name is used to make the demo concrete.
 - No tests. It is a static page with no build.
 - It does not remember anything between reloads, does not take payment, and cannot issue a real ticket.
-- `index (2).html` is an unused duplicate of `index.html`, left by a rename. It is not part of the page.
 
 Live page: https://mohamed-oda245.github.io/sakia-tickets/
