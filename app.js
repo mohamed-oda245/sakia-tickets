@@ -599,7 +599,6 @@
             '<div>الفئة<b>أرضي</b></div>' +
             '<div>السعر<b>' + esc(String(EVENT.price || 300)) + ' ج.م</b></div>' +
           '</div>' +
-          '<div class="stub-r"><span>يُقرأ مرة واحدة</span></div>' +
         '</div>' +
         '<div class="pass-qr">' +
           '<img src="' + img + '" alt="كود QR للتذكرة" width="150" height="150">' +
